@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "id": "bigdaddy1337.qwencloud-usage",
+  "name": "QwenCloud Usage",
+  "publisher": "BigDaddy1337",
+  "version": "0.7.0",
+  "description": "Monitor QwenCloud Token Plan usage with the local QwenCloud CLI.",
+  "icon": "lucide:gauge",
+  "engines": {
+    "api": 0,
+    "engine": ">=2.7.0"
+  },
+  "main": "main.js",
+  "activation": [
+    "onStartup"
+  ],
+  "permissions": {
+    "process": {
+      "run": [
+        "node"
+      ]
+    },
+    "shell": {
+      "open": [
+        "t.qwencloud.com",
+        "home.qwencloud.com",
+        "www.qwencloud.com",
+        "account.qwencloud.com",
+        "auth.qwencloud.com",
+        "qwencloud.com"
+      ]
+    }
+  },
+  "contributes": {
+    "indicators": [
+      {
+        "id": "bigdaddy1337.qwencloud-usage.quota",
+        "title": "QwenCloud Token Plan",
+        "icon": "lucide:gauge"
+      }
+    ]
+  },
+  "homepage": "https://github.com/BigDaddy1337/octopus-qwencloud-usage"
+}

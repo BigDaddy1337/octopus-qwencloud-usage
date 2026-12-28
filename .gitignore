@@ -1,0 +1,18 @@
+# Local dependencies and test output
+node_modules/
+coverage/
+*.log
+
+# Plugin builds
+/dist/
+*.octoplugin
+/*.zip
+
+# Local settings and OS metadata
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
