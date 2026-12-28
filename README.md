@@ -1,6 +1,6 @@
 # QwenCloud Usage
 
-An unofficial Octopus desktop plugin for checking QwenCloud Token Plan usage through the official [QwenCloud CLI](https://github.com/QwenCloud/qwencloud-cli). The **Q** indicator shows the highest percentage used across the available windows. Open it for progress bars, remaining percentages, and local reset times when available.
+An unofficial [Octopus](https://github.com/AIDotNet/Octopus) desktop plugin for checking QwenCloud Token Plan usage through the official [QwenCloud CLI](https://github.com/QwenCloud/qwencloud-cli). The **Q** indicator shows the highest percentage used across the available windows. Open it for progress bars, remaining percentages, and local reset times when available.
 
 ## Setup
 
